@@ -1,3 +1,12 @@
 spring:
   application:
     name: semantic-cache
+  main:
+    allow-bean-definition-overriding: true
+  ai:
+    openai:
+      api-key: ${OPENAI_KEY}
+    vectorstore:
+      redis:
+        index: vectorstore
+        url: redis://localhost:6379
