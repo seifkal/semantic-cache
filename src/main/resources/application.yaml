@@ -13,3 +13,6 @@ spring:
       redis:
         index: vectorstore
         url: redis://localhost:6379
+        initialize-schema: true
+app:
+  similarity-threshold: 0.9
