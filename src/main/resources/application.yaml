@@ -6,6 +6,9 @@ spring:
   ai:
     openai:
       api-key: ${OPENAI_KEY}
+      embedding:
+        options:
+          model: "text-embedding-3-small"
     vectorstore:
       redis:
         index: vectorstore
